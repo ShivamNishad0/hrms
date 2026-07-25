@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+next-env.d.ts
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Next.js
+.next/
+out/
+/build/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Build output
+dist/
+coverage/
+
+# Java / Maven
+**/target/
+**/build/
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.iml
+
+# JetBrains IDEs
+*.iws
+*.ipr
+*.iml
+.idea/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Other
+*.swp
+*.swo
+*.tmp
+*.temp
+*~
